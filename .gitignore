@@ -1,0 +1,27 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Environment variables and API keys
+.env
+.env.*
+
+# Generated models and vector database
+models/*
+!models/.gitkeep
+
+# Uploaded documents and generated data
+documents/*
+data/*
+!documents/.gitkeep
+!data/.gitkeep
+
+# Streamlit
+.streamlit/secrets.toml
+
+# IDE
+.vscode/
+
