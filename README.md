@@ -94,7 +94,13 @@ Open the local URL displayed in your terminal.
 
 ## Screenshots
 
-Screenshots of the application will be added in the screenshots folder.
+### Application Dashboard
+
+![DocuMind AI Dashboard](screenshots/dashboard.png)
+
+### Question Answering and Document Sources
+
+![DocuMind AI Question Answering](screenshots/qa_result.png).
 
 ## Current Implementation and Limitations
 
